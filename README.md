@@ -36,3 +36,17 @@ La página queda en http://localhost:5173
 - `backend/`: API con FastAPI, SQLAlchemy y SQLite.
 - `frontend/`: interfaz con React, Vite y TypeScript.
 - `docs/`: bitácora del proceso con IA, decisiones técnicas, capturas y chats exportados.
+
+## English
+
+Web app to manage AI skills with version history and a task board. University project for Introduction to Artificial Intelligence, built with AI assistance (Cursor and Claude); the process is documented in `docs/`.
+
+- Create projects and skills; every change creates a new version (older versions stay intact and can be restored).
+- Kanban board per project (To do, In progress, Done) with tasks linked to skill versions.
+
+**Tech stack:** `React` · `TypeScript` · `Vite` · `FastAPI` · `SQLAlchemy` · `SQLite`
+
+---
+
+Diseño y desarrollo: **Gabriella Wakil** · [GW Studios](https://www.instagram.com/gw.studios_/)  
+Design & development: **Gabriella Wakil** · [GW Studios](https://www.instagram.com/gw.studios_/)
